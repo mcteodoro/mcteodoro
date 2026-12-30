@@ -1,16 +1,20 @@
-## Hi there 👋
+# Nascimento Tecnologia 💻
 
-<!--
-**mcteodoro/mcteodoro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou a **Teodoro**, bacharel em Sistemas de Informação, de São José do Rio Preto/SP.
+Crio **sites e sistemas para empresas venderem mais** — do site institucional à loja virtual e ao sistema com área restrita.
 
-Here are some ideas to get you started:
+## Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎟️ **[ticket-sales-app](https://github.com/mcteodoro/ticket-sales-app)** — aplicativo de venda de ingressos em TypeScript, com controle de lotes, setores e pagamentos parcelados
+- 🎤 **[painel-promoters](https://github.com/mcteodoro/painel-promoters)** — painel de promoters para eventos: conferência de posts, ranking e acompanhamento de divulgação
+- 🔐 **[secure-login-dashboard-v2](https://github.com/mcteodoro/secure-login-dashboard-v2)** — dashboard com login seguro, cadastro de usuários e banco de dados integrado
+- 🛍️ **[pandora-inspired-store](https://github.com/mcteodoro/pandora-inspired-store)** — loja virtual inspirada em joalheria, com catálogo e vitrine de produtos
+
+## Tecnologias
+
+JavaScript · TypeScript · HTML · CSS · Node.js · Supabase · MongoDB
+
+## Contato
+
+📸 Instagram: [@dev.mc__](https://www.instagram.com/dev.mc__) — orçamento no direct
+📍 São José do Rio Preto/SP
