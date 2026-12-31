@@ -1,6 +1,6 @@
 # Nascimento Tecnologia 💻
 
-Sou a **Teodoro**, bacharel em Sistemas de Informação, de São José do Rio Preto/SP.
+Sou a **Maria Clara*, bacharel em Sistemas de Informação, de São José do Rio Preto/SP.
 Crio **sites e sistemas para empresas venderem mais** — do site institucional à loja virtual e ao sistema com área restrita.
 
 ## Projetos
